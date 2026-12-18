@@ -1,0 +1,690 @@
+[
+  {
+    "id": "ielts-listening-01",
+    "instruction": "LISTENING. Listen to the two short recordings and choose the best answer (A, B, C or D) for Questions 1–10. Audio files can be added later.",
+    "passage": "Listening script 1 – A short conversation:\nMan: Hi, Anna. Do you still live near the city centre?\nWoman: Yes. I live in a small apartment on Green Street. It is close to the bus stop.\nMan: Do you drive to work?\nWoman: No, I take the bus. My work starts at half past eight, so I leave home at about eight.\nMan: What do you do at weekends?\nWoman: I usually play tennis with my neighbour on Saturday mornings.\n\nListening script 2 – A museum announcement:\nWelcome to the City Museum. On Saturdays, we open at ten o'clock in the morning. An adult ticket costs seven pounds. The garden is closed today because of the rain, but all indoor rooms are open. You can leave your bags at the front desk. Our guided tour starts at half past eleven. Thank you for visiting.",
+    "audioUrl": "",
+    "questions": [
+      {
+        "id": "lis01",
+        "text": "Where does Anna live?",
+        "type": "MultipleChoice",
+        "answers": [
+          {
+            "id": "a",
+            "text": "In a small house",
+            "isCorrect": false
+          },
+          {
+            "id": "b",
+            "text": "In an apartment",
+            "isCorrect": true
+          },
+          {
+            "id": "c",
+            "text": "In a hotel",
+            "isCorrect": false
+          },
+          {
+            "id": "d",
+            "text": "On a farm",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "lis02",
+        "text": "How does Anna go to work?",
+        "type": "MultipleChoice",
+        "answers": [
+          {
+            "id": "a",
+            "text": "By bus",
+            "isCorrect": true
+          },
+          {
+            "id": "b",
+            "text": "By car",
+            "isCorrect": false
+          },
+          {
+            "id": "c",
+            "text": "By train",
+            "isCorrect": false
+          },
+          {
+            "id": "d",
+            "text": "On foot",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "lis03",
+        "text": "What time does she start work?",
+        "type": "MultipleChoice",
+        "answers": [
+          {
+            "id": "a",
+            "text": "At 7:30",
+            "isCorrect": false
+          },
+          {
+            "id": "b",
+            "text": "At 8:00",
+            "isCorrect": false
+          },
+          {
+            "id": "c",
+            "text": "At 8:30",
+            "isCorrect": true
+          },
+          {
+            "id": "d",
+            "text": "At 9:00",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "lis04",
+        "text": "What does Anna like doing at the weekend?",
+        "type": "MultipleChoice",
+        "answers": [
+          {
+            "id": "a",
+            "text": "Cooking",
+            "isCorrect": false
+          },
+          {
+            "id": "b",
+            "text": "Playing tennis",
+            "isCorrect": true
+          },
+          {
+            "id": "c",
+            "text": "Watching films",
+            "isCorrect": false
+          },
+          {
+            "id": "d",
+            "text": "Shopping",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "lis05",
+        "text": "Who does she play tennis with?",
+        "type": "MultipleChoice",
+        "answers": [
+          {
+            "id": "a",
+            "text": "Her brother",
+            "isCorrect": false
+          },
+          {
+            "id": "b",
+            "text": "Her colleague",
+            "isCorrect": false
+          },
+          {
+            "id": "c",
+            "text": "Her neighbour",
+            "isCorrect": true
+          },
+          {
+            "id": "d",
+            "text": "Her teacher",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "lis06",
+        "text": "What time does the museum open on Saturday?",
+        "type": "MultipleChoice",
+        "answers": [
+          {
+            "id": "a",
+            "text": "9:00 a.m.",
+            "isCorrect": false
+          },
+          {
+            "id": "b",
+            "text": "9:30 a.m.",
+            "isCorrect": false
+          },
+          {
+            "id": "c",
+            "text": "10:00 a.m.",
+            "isCorrect": true
+          },
+          {
+            "id": "d",
+            "text": "10:30 a.m.",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "lis07",
+        "text": "How much is an adult ticket?",
+        "type": "MultipleChoice",
+        "answers": [
+          {
+            "id": "a",
+            "text": "£5",
+            "isCorrect": false
+          },
+          {
+            "id": "b",
+            "text": "£6",
+            "isCorrect": false
+          },
+          {
+            "id": "c",
+            "text": "£7",
+            "isCorrect": true
+          },
+          {
+            "id": "d",
+            "text": "£8",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "lis08",
+        "text": "Which area is closed today?",
+        "type": "MultipleChoice",
+        "answers": [
+          {
+            "id": "a",
+            "text": "The art room",
+            "isCorrect": false
+          },
+          {
+            "id": "b",
+            "text": "The garden",
+            "isCorrect": true
+          },
+          {
+            "id": "c",
+            "text": "The café",
+            "isCorrect": false
+          },
+          {
+            "id": "d",
+            "text": "The history room",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "lis09",
+        "text": "Where can visitors leave their bags?",
+        "type": "MultipleChoice",
+        "answers": [
+          {
+            "id": "a",
+            "text": "At the front desk",
+            "isCorrect": true
+          },
+          {
+            "id": "b",
+            "text": "In the café",
+            "isCorrect": false
+          },
+          {
+            "id": "c",
+            "text": "Outside the museum",
+            "isCorrect": false
+          },
+          {
+            "id": "d",
+            "text": "In the art room",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "lis10",
+        "text": "What time does the guided tour begin?",
+        "type": "MultipleChoice",
+        "answers": [
+          {
+            "id": "a",
+            "text": "11:00 a.m.",
+            "isCorrect": false
+          },
+          {
+            "id": "b",
+            "text": "11:15 a.m.",
+            "isCorrect": false
+          },
+          {
+            "id": "c",
+            "text": "11:30 a.m.",
+            "isCorrect": true
+          },
+          {
+            "id": "d",
+            "text": "12:00 p.m.",
+            "isCorrect": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ielts-reading-01",
+    "instruction": "READING. Read the two short texts and answer Questions 11–20. Choose the best answer (A, B, C or D).",
+    "passage": "Text 1 – About Lucas\nMy name is Lucas and I am twenty years old. I live in a town near the sea with my parents and my younger sister. I study business at college from Monday to Thursday. On Fridays, I work in a small bookshop. I enjoy my job because I meet many interesting people. In my free time, I like cycling and taking photographs. I usually visit my grandparents on Sunday afternoon.\n\nText 2 – Green Park\nGreen Park is a popular place for families. It is open every day from 7 a.m. to 8 p.m. Visitors can walk, run or have a picnic on the grass. There is a small café near the lake. It sells drinks, sandwiches and cakes. The children's playground is next to the café. Please do not ride bicycles on the grass, and remember to put rubbish in the bins. Dogs are welcome, but they must be kept on a lead.",
+    "image": "",
+    "questions": [
+      {
+        "id": "rea01",
+        "text": "How old is Lucas?",
+        "type": "MultipleChoice",
+        "answers": [
+          {
+            "id": "a",
+            "text": "18",
+            "isCorrect": false
+          },
+          {
+            "id": "b",
+            "text": "19",
+            "isCorrect": false
+          },
+          {
+            "id": "c",
+            "text": "20",
+            "isCorrect": true
+          },
+          {
+            "id": "d",
+            "text": "21",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "rea02",
+        "text": "Where does Lucas study?",
+        "type": "MultipleChoice",
+        "answers": [
+          {
+            "id": "a",
+            "text": "At a university",
+            "isCorrect": false
+          },
+          {
+            "id": "b",
+            "text": "At a college",
+            "isCorrect": true
+          },
+          {
+            "id": "c",
+            "text": "At a school",
+            "isCorrect": false
+          },
+          {
+            "id": "d",
+            "text": "At a language centre",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "rea03",
+        "text": "When does Lucas work in the bookshop?",
+        "type": "MultipleChoice",
+        "answers": [
+          {
+            "id": "a",
+            "text": "On Mondays",
+            "isCorrect": false
+          },
+          {
+            "id": "b",
+            "text": "On Thursdays",
+            "isCorrect": false
+          },
+          {
+            "id": "c",
+            "text": "On Fridays",
+            "isCorrect": true
+          },
+          {
+            "id": "d",
+            "text": "On Sundays",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "rea04",
+        "text": "Why does Lucas enjoy his job?",
+        "type": "MultipleChoice",
+        "answers": [
+          {
+            "id": "a",
+            "text": "He earns a lot of money",
+            "isCorrect": false
+          },
+          {
+            "id": "b",
+            "text": "He meets interesting people",
+            "isCorrect": true
+          },
+          {
+            "id": "c",
+            "text": "He can read all day",
+            "isCorrect": false
+          },
+          {
+            "id": "d",
+            "text": "It is near his home",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "rea05",
+        "text": "When does Lucas usually visit his grandparents?",
+        "type": "MultipleChoice",
+        "answers": [
+          {
+            "id": "a",
+            "text": "Saturday morning",
+            "isCorrect": false
+          },
+          {
+            "id": "b",
+            "text": "Saturday evening",
+            "isCorrect": false
+          },
+          {
+            "id": "c",
+            "text": "Sunday morning",
+            "isCorrect": false
+          },
+          {
+            "id": "d",
+            "text": "Sunday afternoon",
+            "isCorrect": true
+          }
+        ]
+      },
+      {
+        "id": "rea06",
+        "text": "What time does Green Park close?",
+        "type": "MultipleChoice",
+        "answers": [
+          {
+            "id": "a",
+            "text": "6 p.m.",
+            "isCorrect": false
+          },
+          {
+            "id": "b",
+            "text": "7 p.m.",
+            "isCorrect": false
+          },
+          {
+            "id": "c",
+            "text": "8 p.m.",
+            "isCorrect": true
+          },
+          {
+            "id": "d",
+            "text": "9 p.m.",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "rea07",
+        "text": "Where is the café?",
+        "type": "MultipleChoice",
+        "answers": [
+          {
+            "id": "a",
+            "text": "Near the lake",
+            "isCorrect": true
+          },
+          {
+            "id": "b",
+            "text": "Next to the entrance",
+            "isCorrect": false
+          },
+          {
+            "id": "c",
+            "text": "Inside the playground",
+            "isCorrect": false
+          },
+          {
+            "id": "d",
+            "text": "Beside the car park",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "rea08",
+        "text": "Which activity is NOT allowed on the grass?",
+        "type": "MultipleChoice",
+        "answers": [
+          {
+            "id": "a",
+            "text": "Walking",
+            "isCorrect": false
+          },
+          {
+            "id": "b",
+            "text": "Having a picnic",
+            "isCorrect": false
+          },
+          {
+            "id": "c",
+            "text": "Running",
+            "isCorrect": false
+          },
+          {
+            "id": "d",
+            "text": "Riding a bicycle",
+            "isCorrect": true
+          }
+        ]
+      },
+      {
+        "id": "rea09",
+        "text": "What must dog owners do?",
+        "type": "MultipleChoice",
+        "answers": [
+          {
+            "id": "a",
+            "text": "Keep dogs on a lead",
+            "isCorrect": true
+          },
+          {
+            "id": "b",
+            "text": "Keep dogs at home",
+            "isCorrect": false
+          },
+          {
+            "id": "c",
+            "text": "Use the playground",
+            "isCorrect": false
+          },
+          {
+            "id": "d",
+            "text": "Buy food at the café",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "id": "rea10",
+        "text": "What can visitors buy at the café?",
+        "type": "MultipleChoice",
+        "answers": [
+          {
+            "id": "a",
+            "text": "Books and magazines",
+            "isCorrect": false
+          },
+          {
+            "id": "b",
+            "text": "Drinks and sandwiches",
+            "isCorrect": true
+          },
+          {
+            "id": "c",
+            "text": "Toys and games",
+            "isCorrect": false
+          },
+          {
+            "id": "d",
+            "text": "Fruit and vegetables",
+            "isCorrect": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ielts-writing-01",
+    "instruction": "WRITING. Complete all ten beginner-level writing tasks. Follow the suggested word counts where given.",
+    "questions": [
+      {
+        "id": "wri01",
+        "text": "Write a short paragraph (about 50 words) introducing yourself. Include your name, age, home town and interests.",
+        "type": "Essay",
+        "answers": []
+      },
+      {
+        "id": "wri02",
+        "text": "Write an informal email to a friend. Invite your friend to have lunch with you this weekend. Write about 50 words.",
+        "type": "Essay",
+        "answers": []
+      },
+      {
+        "id": "wri03",
+        "text": "Describe your favourite room in your home. Say what it looks like and why you like it. Write 60–80 words.",
+        "type": "Essay",
+        "answers": []
+      },
+      {
+        "id": "wri04",
+        "text": "Describe your typical weekday. Include the times you do three daily activities. Write 60–80 words.",
+        "type": "Essay",
+        "answers": []
+      },
+      {
+        "id": "wri05",
+        "text": "Write a message to your teacher explaining why you cannot attend class tomorrow. Suggest another time to meet. Write about 50 words.",
+        "type": "Essay",
+        "answers": []
+      },
+      {
+        "id": "wri06",
+        "text": "Some people like living in a big city. Others prefer a small town. Which do you prefer? Give two reasons. Write 80–100 words.",
+        "type": "Essay",
+        "answers": []
+      },
+      {
+        "id": "wri07",
+        "text": "Describe a person in your family. Include their appearance, personality and one thing you enjoy doing together. Write 80–100 words.",
+        "type": "Essay",
+        "answers": []
+      },
+      {
+        "id": "wri08",
+        "text": "Weather: Monday – sunny, 25°C; Tuesday – rainy, 20°C; Wednesday – cloudy, 22°C. Write 3–4 sentences comparing the weather.",
+        "type": "Essay",
+        "answers": []
+      },
+      {
+        "id": "wri09",
+        "text": "Write an email to a hotel. Ask about the price of a room, breakfast and check-in time. Write about 60 words.",
+        "type": "Essay",
+        "answers": []
+      },
+      {
+        "id": "wri10",
+        "text": "Do you think children should help with housework? Give your opinion and one or two examples. Write 80–100 words.",
+        "type": "Essay",
+        "answers": []
+      }
+    ]
+  },
+  {
+    "id": "ielts-speaking-01",
+    "instruction": "SPEAKING. Answer these questions aloud. Questions 1–5 are Part 1-style, 6–7 are Part 2-style and 8–10 are simple Part 3-style prompts. The supplied interface has no Speaking question type, so these prompts use type Essay.",
+    "questions": [
+      {
+        "id": "spe01",
+        "text": "Part 1 – What is your full name, and what would you like the examiner to call you?",
+        "type": "Essay",
+        "answers": []
+      },
+      {
+        "id": "spe02",
+        "text": "Part 1 – Where are you from? What do you like about your home town?",
+        "type": "Essay",
+        "answers": []
+      },
+      {
+        "id": "spe03",
+        "text": "Part 1 – Do you work or are you a student? Tell me a little about it.",
+        "type": "Essay",
+        "answers": []
+      },
+      {
+        "id": "spe04",
+        "text": "Part 1 – What do you usually do in your free time?",
+        "type": "Essay",
+        "answers": []
+      },
+      {
+        "id": "spe05",
+        "text": "Part 1 – Do you prefer mornings or evenings? Why?",
+        "type": "Essay",
+        "answers": []
+      },
+      {
+        "id": "spe06",
+        "text": "Part 2 – Describe a person you enjoy spending time with. Say who they are, how you know them, what you do together and why you enjoy their company.",
+        "type": "Essay",
+        "answers": []
+      },
+      {
+        "id": "spe07",
+        "text": "Part 2 – Describe a place in your town that you like. Say where it is, what people can do there and why you like it.",
+        "type": "Essay",
+        "answers": []
+      },
+      {
+        "id": "spe08",
+        "text": "Part 3 – Why do people enjoy spending time with friends? Give a reason and an example.",
+        "type": "Essay",
+        "answers": []
+      },
+      {
+        "id": "spe09",
+        "text": "Part 3 – Is it important for people to learn to cook? Why or why not?",
+        "type": "Essay",
+        "answers": []
+      },
+      {
+        "id": "spe10",
+        "text": "Part 3 – How can people stay healthy in their daily lives? Give two ideas.",
+        "type": "Essay",
+        "answers": []
+      }
+    ]
+  }
+]
