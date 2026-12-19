@@ -10,12 +10,10 @@ import AsyncStorage from "@react-native-async-storage/async-storage";
 import { skipToken } from "@reduxjs/toolkit/query";
 import {
   DarkTheme,
-  Redirect,
   Stack,
   ThemeProvider,
   usePathname,
   useRouter,
-  useSegments,
 } from "expo-router";
 import * as ScreenOrientation from "expo-screen-orientation";
 import { StatusBar } from "expo-status-bar";
@@ -45,7 +43,7 @@ const LayoutApp = ({ children }: { children: ReactNode }) => {
         await AsyncStorage.multiRemove(["accessToken", "refreshToken"]);
         dispatch(setRefreshTokenAction(false));
         message.error("Your session is ended please login");
-        router.replace("/landing");
+        router.replace("/(auth)/landing");
       }
     };
     handleErrorRefreshToken();
@@ -98,20 +96,6 @@ const RootLayout = () => {
 };
 
 const RootNavigation = () => {
-  const { isAuthenticated } = useGetAccount();
-  const segments = useSegments();
-
-  const inAuthGroup = segments[0] === "(auth)";
-  const inDrawerGroup = segments[0] === "(drawer)";
-
-  if (isAuthenticated && inAuthGroup) {
-    return <Redirect href="/(drawer)/(tabs)/quiz" />;
-  }
-
-  if (!isAuthenticated && inDrawerGroup) {
-    return <Redirect href="/(auth)/landing" />;
-  }
-
   return (
     <Stack>
       <Stack.Screen name="(auth)" options={{ headerShown: false }} />
